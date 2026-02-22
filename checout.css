@@ -1,0 +1,118 @@
+:root {
+    --orange: #d87d4a;
+    --black: #000000;
+    --white: #ffffff;
+    --grey-bg: #f2f2f2;
+    --border: #cfcfcf;
+    --error: #cd2c2c;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    background-color: var(--grey-bg);
+    margin: 0; padding: 0;
+}
+
+.container { max-width: 1100px; margin: 0 auto; }
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 24px;
+    text-decoration: none;
+    color: grey;
+    font-size: 15px;
+}
+
+/* Layout */
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+@media (min-width: 900px) {
+    .checkout-layout { grid-template-columns: 2fr 1fr; align-items: start; }
+}
+
+/* Cards */
+.checkout-card, .summary-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+}
+
+/* Form Styling */
+.sub-heading {
+    color: var(--orange);
+    letter-spacing: 1px;
+    margin: 30px 0 15px;
+}
+
+.grid-2-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.input-group { display: flex; flex-direction: column; margin-bottom: 15px; }
+.input-group label { font-size: 12px; font-weight: bold; margin-bottom: 8px; }
+.input-group input {
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Error State */
+.input-group.error input { border-color: var(--error); }
+.label-row { display: flex; justify-content: space-between; }
+.error-msg { color: var(--error); font-size: 12px; }
+
+/* Radio Buttons */
+.radio-container {
+    display: block;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.radio-tile {
+    display: block;
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+input[type="radio"]:checked + .radio-tile {
+    border-color: var(--orange);
+}
+
+/* Summary Details */
+.cart-item { display: flex; align-items: center; margin-bottom: 24px; }
+.cart-item img { border-radius: 8px; width: 64px; margin-right: 15px; }
+.item-info { flex-grow: 1; }
+.item-name { font-weight: bold; margin: 0; }
+.item-price { color: grey; font-size: 14px; margin: 0; }
+.item-qty { color: grey; font-weight: bold; }
+
+.summary-rows .row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: grey;
+}
+
+.grand-total { margin-top: 20px; }
+.grand-total strong { color: var(--orange); font-size: 18px; }
+
+.btn-primary {
+    width: 100%;
+    background: var(--orange);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-weight: bold;
+    margin-top: 24px;
+    cursor: pointer;
+}

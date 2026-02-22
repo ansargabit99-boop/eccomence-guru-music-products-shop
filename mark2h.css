@@ -1,0 +1,228 @@
+:root {
+    --orange: #D87D4A;
+    --light-orange: #fbaf85;
+    --black: #000000;
+    --white: #FFFFFF;
+    --gray-bg: #F1F1F1;
+    --font-main: 'Manrope', sans-serif;
+}
+
+body {
+    font-family: var(--font-main);
+    margin: 0;
+    color: var(--black);
+}
+
+.container {
+    max-width: 1110px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Navbar */
+.navbar {
+    background: #101010;
+    color: white;
+    padding: 30px 0;
+    border-bottom: 1px solid #ffffff33;
+}
+
+.flex-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    gap: 34px;
+    list-style: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Product Hero */
+.product-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 125px;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.product-image-bg {
+    background-color: var(--gray-bg);
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+}
+
+.new-product {
+    color: var(--orange);
+    letter-spacing: 10px;
+    font-size: 14px;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 18px;
+    margin: 30px 0;
+}
+
+.btn-primary {
+    background: var(--orange);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: var(--light-orange);
+}
+
+/* Features Grid */
+.details-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 120px;
+    margin-top: 100px;
+}
+
+.in-the-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.in-the-box li span {
+    color: var(--orange);
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+/* Branding Section */
+.branding-section {
+    display: flex;
+    align-items: center;
+    gap: 120px;
+    margin: 160px auto;
+}
+
+.branding-text h2 span {
+    color: var(--orange);
+}
+.feature-container {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding: 100px 10%;
+}
+
+.feature-text {
+    flex: 1;
+}
+
+.feature-text h2 {
+    font-size: 40px;
+    line-height: 1.1;
+    margin-bottom: 30px;
+}
+
+.feature-text span {
+    color: #d87d4a; /* Brand Orange */
+}
+
+.feature-text p {
+    color: #7d7d7d;
+    line-height: 1.6;
+}
+
+.feature-image {
+    flex: 1;
+}
+
+.feature-image img {
+    width: 100%;
+    border-radius: 8px;
+    filter: grayscale(20%); /* Optional to match the vibe */
+}
+.rec-grid {
+    display: flex; gap: 1rem;
+}
+/* --- Footer Section --- */
+.main-footer {
+    background-color: #101010;
+    color: #fff;
+    padding: 60px 10% 40px;
+    position: relative;
+}
+
+/* The orange line at the top of footer */
+.main-footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 10%;
+    width: 100px;
+    height: 4px;
+    background-color: #d87d4a;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.footer-nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.footer-mid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+}
+
+.footer-desc {
+    width: 50%;
+    color: #7d7d7d;
+    line-height: 1.6;
+}
+
+.social-icons span {
+    margin-left: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    color: #7d7d7d;
+    font-size: 14px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .split-section, .feature-container, .footer-top, .footer-mid {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-desc { width: 100%; }
+}

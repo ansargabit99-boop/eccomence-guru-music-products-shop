@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Audiophile</title>
+    <link rel="stylesheet" href="checout.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header class="header">
+    <img src="assets/shared/desktop/logo.svg" alt="Audiophile logo">
+
+    <nav>
+      <ul>
+        <li>Home</li>
+        <li class="headphones">Headphones</li>
+        <li class="speakers">Speakers</li>
+        <li class="earphones">Earphones</li>
+      </ul>
+    </nav>
+
+    <div class="cart-box">
+      <img src="assets/shared/desktop/icon-cart.svg" class="cart-icon" alt="">
+      <div class="cart-badge"></div>
+    </div>
+  </header>
+    <div class="container">
+        <a href="#" class="back-link">Go Back</a>
+
+        <main class="checkout-layout">
+            <section class="checkout-card">
+                <h1>CHECKOUT</h1>
+                
+                <form>
+                    <div class="form-section">
+                        <h6 class="sub-heading">BILLING DETAILS</h6>
+                        <div class="grid-2-col">
+                            <div class="input-group">
+                                <label>Name</label>
+                                <input type="text" placeholder="Alexei Ward">
+                            </div>
+                            <div class="input-group">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="alexei@mail.com">
+                            </div>
+                            <div class="input-group">
+                                <label>Phone Number</label>
+                                <input type="tel" placeholder="+1 202-555-0136">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h6 class="sub-heading">SHIPPING INFO</h6>
+                        <div class="input-group full-width error">
+                            <div class="label-row">
+                                <label>Your Address</label>
+                                <span class="error-msg">Field cannot be empty</span>
+                            </div>
+                            <input type="text" important>
+                        </div>
+                        <div class="grid-2-col">
+                            <div class="input-group">
+                                <label>ZIP Code</label>
+                                <input type="text" placeholder="10001">
+                            </div>
+                            <div class="input-group">
+                                <label>City</label>
+                                <input type="text" placeholder="New York">
+                            </div>
+                            <div class="input-group">
+                                <label>Country</label>
+                                <input type="text" placeholder="United States">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h6 class="sub-heading">PAYMENT DETAILS</h6>
+                        <div class="grid-2-col">
+                            <label class="payment-label">Payment Method</label>
+                            <div class="radio-group">
+                                <label class="radio-container">
+                                    <input type="radio" name="payment" value="emoney">
+                                    <span class="radio-tile">e-Money</span>
+                                </label>
+                                <label class="radio-container">
+                                    <input type="radio" name="payment" value="cod" checked>
+                                    <span class="radio-tile">Cash on Delivery</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cod-notice">
+                        <img src="https://img.icons8.com/color/48/delivery.png" alt="icon">
+                        <p>The 'Cash on Delivery' option enables you to pay in cash when our delivery courier arrives at your residence.</p>
+                    </div>
+                </form>
+            </section>
+
+            <aside class="summary-card">
+                <h3>SUMMARY</h3>
+                <div class="cart-item">
+                    <img src="https://via.placeholder.com/64" alt="Headphones">
+                    <div class="item-info">
+                        <p class="item-name">XX99 MK II</p>
+                        <p class="item-price">$ 2,999</p>
+                    </div>
+                    <span class="item-qty">x2</span>
+                </div>
+
+                <div class="summary-rows">
+                    <div class="row"><span>TOTAL</span> <strong>$ 5,998</strong></div>
+                    <div class="row"><span>SHIPPING</span> <strong>$ 50</strong></div>
+                    <div class="row"><span>VAT (INCLUDED)</span> <strong>$ 1,199.6</strong></div>
+                    <div class="row grand-total"><span>GRAND TOTAL</span> <strong>$ 7,247.6</strong></div>
+                </div>
+                <button class="btn-primary" >CONTINUE & PAY</button>
+            </aside>
+        </main>
+    </div>
+
+</body>
+</html>
